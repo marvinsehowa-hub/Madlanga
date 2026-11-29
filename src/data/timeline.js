@@ -19,6 +19,30 @@ export const STRANDS = {
 
 export const timeline = [
   {
+    date: '2026-11-26',
+    strand: 'hearings',
+    certainty: 'documented',
+    title: 'Sixteen sitting days, and the inquiry turns to the metro police',
+    body: 'Between the resumption on 9 November and Day 201 on the 26th the commission sits sixteen times, its busiest stretch of the year. After Matlala and Sifolo the witnesses change character: warrant officers and constables of the Johannesburg metro police, an IDAC investigator, protected witnesses heard only as C and T, and — on the last two days — the former SARS commissioner Prof Edward Kieswetter. Clips from the metro police evidence include an audio recording said to capture an officer being pressured, and a JMPD officer who told the commission she had lied under oath out of fear. None of those witnesses is in this register yet; they are named on the commission\'s own index and are recorded here as a thread that has opened, not as findings.',
+    people: ['the-commission'],
+  },
+  {
+    date: '2026-11-12',
+    strand: 'hearings',
+    certainty: 'documented',
+    title: 'Sifolo gives his evidence',
+    body: 'Dr Ntandazo Sifolo, acting coordinator of NICOC, finally testifies on Day 193, six weeks after he was first due and three weeks after the argument about whether the public could hear him. Adv Chaskalson SC leads. The commission\'s index lists him as the day\'s witness and publishes audio and a transcript, so the compromise reached on 29 October — most of his material usable in open session, some reserved for closed questioning — appears to have held.',
+    people: ['sifolo', 'chaskalson', 'the-commission'],
+  },
+  {
+    date: '2026-11-11',
+    strand: 'hearings',
+    certainty: 'documented',
+    title: 'Matlala finishes giving evidence',
+    body: 'The witness the commission waited longest for concludes after three days — Days 190 to 192, led first by Adv Hassim SC and then by Adv Pooe. He and Hassim disagreed openly on the record. Among the things he said: that he assumed R15 million had come from Suliman Carrim rather than from Morgan Maumela, and that he had planned to leak photographs to expose SAPS. His own counsel argued separately that police had no reasonable grounds to arrest him. The questioning ran under an unresolved argument over whether statements tied to his collapsed plea-and-sentence agreement could be used at all. What he said is his account, tested only by cross-examination, and the commission has made no finding on any of it.',
+    people: ['matlala', 'carrim', 'the-commission'],
+  },
+  {
     date: '2026-11-09',
     strand: 'hearings',
     certainty: 'documented',

@@ -14,6 +14,13 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(__dirname, '..', 'src', 'data', 'videos.json');
+/** The commission's own sitting-day index, captured by sweep-day-index.mjs. */
+const DAY_INDEX = resolve(
+  __dirname,
+  '..',
+  'staging',
+  'commission-day-index.json'
+);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 export const PLAYLISTS = [
@@ -497,6 +504,62 @@ async function main() {
     console.log(
       `\nrepaired ${repaired} record(s) that had no date, by re-reading their ` +
         `stored relative age against the day they were first seen`
+    );
+  }
+
+  // Reconcile day numbers against the commission's own index.
+  //
+  // Clip titles carry a day number, and for three sittings in November the
+  // channel's number was four lower than the commission's: its "Day 188" was
+  // the commission's Day 192. The channel corrected itself a few days later,
+  // but the wrong numbers were already in the archive and the app shows them.
+  //
+  // The commission's numbering is the authoritative one - it is the body doing
+  // the numbering - so where the captured index has a day for a date, that
+  // wins over whatever a video title claims.
+  let renumbered = 0;
+  try {
+    const index = JSON.parse(readFileSync(DAY_INDEX, 'utf8'));
+    const officialByDate = new Map(
+      index.days.filter((d) => d.date).map((d) => [d.date, d.day])
+    );
+    for (const v of all) {
+      const official = officialByDate.get(v.date);
+      if (!official || !v.hearingDay || v.hearingDay === official) continue;
+
+      // Only correct records where the date really is the date of the sitting,
+      // or the "correction" does more damage than the error. Three guards,
+      // each for a case this got wrong on its first run:
+      //
+      //  - Parliament's Ad Hoc Committee numbers its own days. Its "Day 2" is
+      //    not the commission's Day 28, and overwriting it invents a sitting.
+      //  - A highlights or repeat package carries the day it is ABOUT and the
+      //    date it was PUBLISHED, which are weeks apart. "Day 3 Highlights"
+      //    became Day 20 that way.
+      //  - An approximate date is derived from a clip's publication age, so it
+      //    is not evidence of which day was sat at all.
+      const isCommitteeNumbering = /ad hoc/i.test(v.title);
+      const isRetrospective = /highlight|repeat|recap|wrap/i.test(v.title);
+      if (
+        isCommitteeNumbering ||
+        isRetrospective ||
+        v.dateApprox !== false ||
+        v.kind !== 'session'
+      ) {
+        continue;
+      }
+
+      v.hearingDayFromTitle = v.hearingDay;
+      v.hearingDay = official;
+      renumbered++;
+    }
+  } catch {
+    // No captured index yet; titles are all we have.
+  }
+  if (renumbered) {
+    console.log(
+      `\nrenumbered ${renumbered} record(s) whose title day number disagreed ` +
+        `with the commission's own index (the index wins)`
     );
   }
 

@@ -164,13 +164,13 @@ export const people = [
     category: 'accused',
     severity: 'central',
     status:
-      'In custody (Kgosi Mampuru); returned to the witness stand 9 Nov 2026 and was questioned',
+      'In custody (Kgosi Mampuru); gave evidence over three days and concluded (9–11 Nov 2026)',
     appearance: {
       status: 'appeared',
-      date: '2026-11-09',
+      date: '2026-11-11',
       clip: 'IG0PzGUDZwU',
       detail:
-        'Brought before the commission on 24 August but not questioned — his counsel obtained a stand-down because lead counsel was absent — and his appearance was then put off to 14 December, the chair observing that it was "unacceptable that Matlala was only subpoenaed on the 25th". He was in fact called back more than five weeks early, taking the stand on 9 November when public hearings resumed, with a second day listed for the 10th. Adv Hassim led the questioning and the two of them openly disagreed; a clip of the exchange is titled "You said things that are not true because you were not okay". Reports say the questioning was shadowed by an argument over whether statements tied to his collapsed plea-and-sentence agreement in the SAPS health-services tender case could be used at all, the chair having directed on 7 November that both sides file argument of no more than fifteen pages. What he actually answered is not yet in the published clip record beyond those two exchanges.',
+        'Brought before the commission on 24 August but not questioned — his counsel obtained a stand-down because lead counsel was absent — and his appearance was then put off to 14 December, the chair observing that it was "unacceptable that Matlala was only subpoenaed on the 25th". He was in fact called back more than five weeks early, and the commission\'s index records him as the witness on Days 190, 191 and 192: 9, 10 and 11 November. Adv Hassim led the first day and Adv Pooe the next two. He and Hassim disagreed openly, in an exchange clipped under the line "You said things that are not true because you were not okay". His evidence concluded on the third day. Among the things he said on the record: that he assumed R15 million had come from Carrim rather than from Morgan Maumela, and that he had planned to leak pictures to expose SAPS. Reports say the questioning ran under an unresolved argument about whether statements tied to his collapsed plea-and-sentence agreement in the police health-services tender case could be used at all. Separately, his own counsel Adv Anneline van den Heever argued in November that police had no reasonable grounds to arrest him.',
     },
     summary:
       "The businessman at the centre of the syndicate allegations. Holder of a large SAPS health-services contract later cancelled, arrested in 2025 on attempted-murder charges, and alleged to have cultivated relationships with senior police officers and politicians. He gave evidence to Parliament's Ad Hoc Committee from prison in December 2025. He came before the Madlanga Commission itself on 24 August 2026, but was not questioned that day: his counsel asked for a stand-down because his lead counsel was absent. No substantive testimony by him to the commission appears in the published record yet.",
@@ -638,13 +638,12 @@ export const people = [
     org: 'NICOC',
     category: 'witness',
     severity: null,
-    status:
-      'Due to testify; his documents split between public and closed use (29 Oct 2026)',
+    status: 'Gave evidence 12 Nov 2026, after the fight over his documents',
     appearance: {
-      status: 'postponed',
-      date: '2026-10-29',
+      status: 'appeared',
+      date: '2026-11-12',
       detail:
-        'He was due to begin giving evidence on 13 October. The evidence leaders applied to have him heard in camera, much of his material being classified intelligence documents. The commission sat in public on 21 October to argue the point — media houses including amaBhungane, Daily Maverick and Media24 opposing a closed hearing — and reserved its ruling. The outcome on 29 October was a split rather than a yes or no: Sifolo agreed that some of his documents may be used in public, and the chair set them out in three schedules. Annexure A material may be used to question witnesses in public but not displayed; Annexure C may be used and displayed at the evidence leader\'s discretion; Annexure B is for private questioning only. The media respondents may still press for more, with a supplementary affidavit due 3 November, the evidence leaders\' answer on 5 November and further argument on 6 November. He is a witness on the commission\'s own schedule, not a person accused of anything.',
+        'He was due to begin giving evidence on 13 October. The evidence leaders applied to have him heard in camera, much of his material being classified intelligence documents. The commission sat in public on 21 October to argue the point — media houses including amaBhungane, Daily Maverick and Media24 opposing a closed hearing — and reserved its ruling. The outcome on 29 October was a split rather than a yes or no: Sifolo agreed that some of his documents may be used in public, and the chair set them out in three schedules. Annexure A material may be used to question witnesses in public but not displayed; Annexure C may be used and displayed at the evidence leader\'s discretion; Annexure B is for private questioning only. The media respondents may still press for more, with a supplementary affidavit due 3 November, the evidence leaders\' answer on 5 November and further argument on 6 November. He gave his evidence on 12 November — the commission\'s Day 193, led by Adv Chaskalson SC — six weeks after he was first due. He is a witness on the commission\'s own schedule, not a person accused of anything.',
     },
     // Named on the commission's own hearing index for Day 185, not in any clip
     // title - the 21 October streams are titled by date alone. Same practical

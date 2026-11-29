@@ -1,8 +1,92 @@
 {
   "source": "https://criminaljusticecommission.org.za/hearings",
-  "capturedAt": "2026-10-26",
+  "capturedAt": "2026-11-29",
   "note": "Official sitting-day index as published by the commission. 182 days, 2025-09-17 to 2026-10-06. 173 carry witness attribution; 402 materials in total across all days. Witness/evidenceLeader strings are reproduced as published, including their typos. Material TYPES were not captured in this scrape - only counts. Days 6, 14 and 56 were confirmed by hand from the site and carry types/transcript flags; the rest do not, so a materials count above zero does NOT imply a transcript exists.",
   "days": [
+    {
+      "day": 201,
+      "date": "2026-11-26",
+      "materials": 2,
+      "witness": "Prof Edward Kieswetter; Witness T.",
+      "evidenceLeader": "Adv Chaskalson SC."
+    },
+    {
+      "day": 200,
+      "date": "2026-11-25",
+      "materials": 2,
+      "witness": "Prof Edward Kieswetter.",
+      "evidenceLeader": "Adv Chaskalson."
+    },
+    {
+      "day": 199,
+      "date": "2026-11-24",
+      "materials": 1,
+      "witness": "Witness T.",
+      "evidenceLeader": "Adv Sikhakhane."
+    },
+    {
+      "day": 198,
+      "date": "2026-11-23",
+      "materials": 2,
+      "witness": "Witness C.",
+      "evidenceLeader": "Adv Pooe."
+    },
+    {
+      "day": 197,
+      "date": "2026-11-19",
+      "materials": 2,
+      "witness": "IDAC Investigator Anthony Winston Sehas.",
+      "evidenceLeader": "Adv Motlhasedi."
+    },
+    {
+      "day": 196,
+      "date": "2026-11-17",
+      "materials": 0,
+      "witness": null,
+      "evidenceLeader": null
+    },
+    {
+      "day": 195,
+      "date": "2026-11-16",
+      "materials": 2,
+      "witness": "Mr Clive Naicker.",
+      "evidenceLeader": "Adv Sikhakhane."
+    },
+    {
+      "day": 194,
+      "date": "2026-11-13",
+      "materials": 2,
+      "witness": "Warrant Officer Phuti Eric Mashala; Constable.",
+      "evidenceLeader": "Adv Pooe."
+    },
+    {
+      "day": 193,
+      "date": "2026-11-12",
+      "materials": 2,
+      "witness": "Dr Ntandazo Sifolo",
+      "evidenceLeader": "Adv Chaskalson SC"
+    },
+    {
+      "day": 192,
+      "date": "2026-11-11",
+      "materials": 2,
+      "witness": "Mr Vusimuzi Matlala.",
+      "evidenceLeader": "Adv Pooe."
+    },
+    {
+      "day": 191,
+      "date": "2026-11-10",
+      "materials": 2,
+      "witness": "Mr Vusimuzi Matlala.",
+      "evidenceLeader": "Adv Pooe."
+    },
+    {
+      "day": 190,
+      "date": "2026-11-09",
+      "materials": 2,
+      "witness": "Mr Vusimuzi Matlala.",
+      "evidenceLeader": "Adv Hassim SC."
+    },
     {
       "day": 185,
       "date": "2026-10-21",
