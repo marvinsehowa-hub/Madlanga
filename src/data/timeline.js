@@ -19,6 +19,30 @@ export const STRANDS = {
 
 export const timeline = [
   {
+    date: '2026-11-30',
+    strand: 'hearings',
+    certainty: 'documented',
+    title: 'The metro police thread reaches the tactical unit',
+    body: 'JMPD Superintendent Phineas Manyama gives evidence on Day 203, led by Adv Segeels-Ncube, after an audio recording was played earlier in the month that was said to capture an officer being pressured. He denies shielding syndicates as head of the JMPD tactical unit. Parliament\'s Ad Hoc Committee also resumes its own hearings into Mkhwanazi\'s allegations in early December, so both forums are sitting again.',
+    people: ['the-commission', 'adhoc-mps'],
+  },
+  {
+    date: '2026-11-26',
+    strand: 'hearings',
+    certainty: 'documented',
+    title: 'A protected witness names a businessman and a prosecutor',
+    body: 'Witness T, heard remotely and partly in closed session, makes two allegations the commission has not tested. The first is that Clive Naicker — the tow-truck businessman who gave evidence ten days earlier — ordered the killing of Tamryn Raju, and is tied to a Durban drug syndicate. The witness said Raju had wanted to expose his drug operations and police connections, and had been sent threatening messages, one warning she would "pay the ultimate price". Naicker denies it. The second is that a senior prosecutor, Roshiela Benimadho, took R150,000 in cash from an associate of Naicker to have a drug case against Raju struck off the roll in 2024. Benimadho denies it and has opened a case of her own. The chair pressed the witness on his account, noting that magistrates\' courts do not ordinarily sit on a Saturday, which is when he said the payment happened. No finding has been made on any of it, and both denials belong beside the claims.',
+    people: ['naicker', 'madlanga', 'the-commission'],
+  },
+  {
+    date: '2026-11-17',
+    strand: 'safety',
+    certainty: 'documented',
+    title: 'Tamryn Raju is shot dead',
+    body: 'Tamryn Raju, 32, is shot dead inside her home in Shastri Park, Phoenix, at about five in the morning. Her young daughter is in the house. She was a relative of Clive Naicker, who had finished giving evidence to the commission the day before, and she had posted about the inquiry on TikTok, including a video of his testimony. Her father Elvis Raju was killed in 2023. Police have made no arrests and say the motive is under investigation. What is established here is a death and its timing; who is responsible is not, and the allegation made at the commission nine days later is recorded separately and denied.',
+    people: ['naicker', 'the-commission'],
+  },
+  {
     date: '2026-11-26',
     strand: 'hearings',
     certainty: 'documented',

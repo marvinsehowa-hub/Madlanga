@@ -1,8 +1,22 @@
 {
   "source": "https://criminaljusticecommission.org.za/hearings",
-  "capturedAt": "2026-11-29",
+  "capturedAt": "2026-12-04",
   "note": "Official sitting-day index as published by the commission. 182 days, 2025-09-17 to 2026-10-06. 173 carry witness attribution; 402 materials in total across all days. Witness/evidenceLeader strings are reproduced as published, including their typos. Material TYPES were not captured in this scrape - only counts. Days 6, 14 and 56 were confirmed by hand from the site and carry types/transcript flags; the rest do not, so a materials count above zero does NOT imply a transcript exists.",
   "days": [
+    {
+      "day": 203,
+      "date": "2026-11-30",
+      "materials": 2,
+      "witness": "JMPD Superintendent Phineas Manyama.",
+      "evidenceLeader": "Adv Segeels-Ncube."
+    },
+    {
+      "day": 202,
+      "date": "2026-11-27",
+      "materials": 1,
+      "witness": "Witness T; Mr Kiruben Rungarajh Naidoo.",
+      "evidenceLeader": "Adv Sikhakhane."
+    },
     {
       "day": 201,
       "date": "2026-11-26",

@@ -44,7 +44,7 @@ export const outstandingAppearances = people
  * index. Update `count` and `asAt` together when that page moves on.
  * Source: https://criminaljusticecommission.org.za/hearings
  */
-export const OFFICIAL_HEARING_DAYS = { count: 201, asAt: '2026-11-26' };
+export const OFFICIAL_HEARING_DAYS = { count: 203, asAt: '2026-11-30' };
 
 export const videos = videoData.videos;
 export const articles = articleData.articles;

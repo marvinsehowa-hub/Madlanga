@@ -656,9 +656,49 @@ export const people = [
     notes: [
       'The fight over his evidence is an open-justice question rather than an allegation against him: the commission has published audio and a transcript for the sitting, but his testimony itself has not begun.',
       'What the sealed material is about, per the affidavit supporting the in-camera application: the relationship between NICOC and the other intelligence and security structures, and how threats are identified, assessed and reported — specifically threats arising from organised crime and from criminal syndicates infiltrating the criminal justice system. That is the subject of the inquiry itself, which is why the question of hearing it in public was contested.',
+      'In his evidence he said the office of the Inspector-General of Intelligence could no longer be trusted to carry out oversight impartially, and that NICOC had briefed President Ramaphosa verbally on 30 June 2025. The suspended Inspector-General, Imtiaz Fazel, answered him at the commission at the end of November, saying the evidence amounted to treating him as a threat to national security.',
       'Nine documents may be used to question him in open session but not shown, to stop the material being copied.',
     ],
     matchers: ['sifolo', 'ntandazo sifolo'],
+  },
+  {
+    id: 'naicker',
+    name: 'Clive Naicker',
+    aka: 'Durban tow-truck businessman',
+    role: 'Businessman; witness before the commission',
+    org: '—',
+    category: 'accused',
+    severity: 'implicated',
+    status:
+      'Gave evidence 16 Nov 2026. Accused by a protected witness of ordering a killing; he denies it',
+    appearance: {
+      status: 'appeared',
+      date: '2026-11-16',
+      detail:
+        'The commission\'s index records him as the witness on Day 195, 16 November 2026, led by Adv Sikhakhane. He was questioned about Bevan Loftus. Ten days later a protected witness made allegations against him that the commission has not tested and on which it has made no finding.',
+    },
+    summary:
+      'A Durban tow-truck businessman who gave evidence to the commission in November 2026. Witness T later told the commission that he ordered the killing of Tamryn Raju, a relative of his who was shot dead the day after he finished testifying, and linked him to a Durban drug syndicate. He denies all of it. Nothing has been tested, no finding has been made, and no one has been arrested for the killing.',
+    allegations: [
+      {
+        what: 'Alleged to have ordered the killing of Tamryn Raju, a relative, who was shot dead at her Phoenix home on 17 November 2026 — the day after he finished giving evidence. The witness said she had wanted to expose his drug operations and police connections, and that there was a bitter history between them.',
+        by: 'Witness T (protected witness)',
+        forum: 'Madlanga Commission',
+        response:
+          'Naicker denies the allegation. No one has been arrested for the killing and police say the motive is still under investigation. The commission has made no finding.',
+        basis: 'public-record',
+        presented: '2026-11-26',
+      },
+      {
+        what: 'Alleged links to a Durban drug syndicate.',
+        by: 'Witness T (protected witness)',
+        forum: 'Madlanga Commission',
+        response: 'Denied. Untested before the commission.',
+        basis: 'public-record',
+        presented: '2026-11-26',
+      },
+    ],
+    matchers: ['clive naicker', 'naicker'],
   },
   {
     id: 'maphosho',
@@ -1508,6 +1548,28 @@ export const people = [
       'Public access to the testimony was withdrawn on hearing day 100.',
     ],
     matchers: ['witness g'],
+  },
+  {
+    id: 'witness-t',
+    name: 'Witness T',
+    role: 'Protected witness',
+    org: '—',
+    category: 'witness',
+    severity: null,
+    status: 'Gave evidence 24 and 27 Nov 2026, remotely and partly in closed session',
+    appearance: {
+      status: 'appeared',
+      date: '2026-11-27',
+      detail:
+        'Listed by the commission as the witness on Days 199 and 202, led by Adv Sikhakhane, heard remotely and partly behind closed doors.',
+    },
+    summary:
+      'A protected witness who made the most serious allegations yet put to the commission: that Clive Naicker ordered the killing of Tamryn Raju and is tied to a Durban drug syndicate, and that a senior prosecutor took R150,000 to have a case struck from the roll. Both are denied. The chair pressed him on his account of when the payment was made, pointing out that magistrates\' courts do not ordinarily sit on a Saturday. Nothing he alleged has been tested and the commission has made no finding on any of it.',
+    allegations: [],
+    notes: [
+      'What a protected witness says is evidence to be tested like any other, and this index records it as a claim made, not as a thing established.',
+    ],
+    matchers: ['witness t'],
   },
   {
     id: 'gavin-jacob',
